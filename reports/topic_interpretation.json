@@ -1,0 +1,32 @@
+{
+  "selected_k": 4,
+  "labels": {
+    "4": {
+      "0": "Одежда: размер и посадка",
+      "1": "Электроника: звук и работа",
+      "2": "Косметика и уход",
+      "3": "Комплектация, брак и возврат"
+    },
+    "6": {
+      "0": "Одежда: размер и ткань",
+      "1": "Общие похвалы качеству",
+      "2": "Тушь и смешанные товары",
+      "3": "Упаковка и получение заказа",
+      "4": "Уход за кожей и волосами",
+      "5": "Работа техники и недостатки"
+    },
+    "8": {
+      "0": "Одежда: посадка и ткань",
+      "1": "Наушники и часы",
+      "2": "Тушь и коврики: смешанная тема",
+      "3": "Упаковка и возвраты",
+      "4": "Уход за кожей и волосами",
+      "5": "Работа зарядки и недостатки",
+      "6": "Одежда и обувь: качество",
+      "7": "Разные товары: сборка и впечатления"
+    }
+  },
+  "reason": "K=4: minimum held-out perplexity and four comparatively clear groups. K=6 has mixed mascara/food/mat terms and a generic praise topic; K=8 duplicates clothing and retains mixed topics. Names are provisional interpretations, not objective categories.",
+  "reviewed_documents_per_topic": 3,
+  "review_scope": "Top-three training documents per topic inspected; only short excerpts about products are included in public reports."
+}

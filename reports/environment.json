@@ -1,0 +1,9 @@
+{
+  "python": "3.12.16",
+  "sklearn": "1.10.0",
+  "pandas": "3.1.2",
+  "numpy": "2.5.5",
+  "machine": "arm64",
+  "blas_threads": 4,
+  "lda_jobs": 4
+}

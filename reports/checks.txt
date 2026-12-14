@@ -1,0 +1,4 @@
+PASS: unchanged original files; disjoint products and normalized texts; fixed split;
+train-only TF-IDF vocabulary and IDF; saved test probabilities and all classification metrics;
+train-only LDA vocabulary; 3 fitted LDA candidates; topic words; 54 topic excerpts; 12 errors.
+No new sentiment test predictions were computed by validation.

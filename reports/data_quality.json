@@ -1,0 +1,58 @@
+{
+  "raw_rows": 27248,
+  "raw_columns": [
+    "review_id",
+    "product_id",
+    "category",
+    "category_label",
+    "rating",
+    "text",
+    "pros",
+    "cons",
+    "date"
+  ],
+  "missing_fields": {
+    "review_id": 0,
+    "product_id": 0,
+    "category": 0,
+    "category_label": 0,
+    "rating": 0,
+    "text": 7689,
+    "pros": 13672,
+    "cons": 18836,
+    "date": 0
+  },
+  "empty_main_text": 7689,
+  "empty_combined_text": 0,
+  "raw_combined_duplicates": 0,
+  "rating_counts": {
+    "1": 3385,
+    "2": 1180,
+    "3": 2280,
+    "4": 2928,
+    "5": 17475
+  },
+  "products": 7086,
+  "categories": {
+    "Косметика и уход": 6008,
+    "Электроника": 4733,
+    "Одежда и обувь": 4534,
+    "Спорт и отдых": 3312,
+    "Детские товары": 3110,
+    "Товары для дома": 2852,
+    "Продукты питания": 2699
+  },
+  "normalized_duplicates_before_policy": 1,
+  "no_cyrillic_rows": 0,
+  "conflicting_normalized_texts": 0,
+  "conflicting_rows_excluded": 0,
+  "same_label_normalized_duplicates_excluded": 1,
+  "clean_rows": 27247,
+  "class_counts": {
+    "positive": 20402,
+    "negative": 4565,
+    "neutral": 2280
+  },
+  "raw_sha256": "eca8620637127841f3f8cc108ffbee839e18d0584de79ed5eef74c8e020b9cf6",
+  "reviews_sha256": "8cb0bf50a6bc74d14f397888835befe23613c6c5eb4f2c0f5c41cff4e99dedfb"
+}

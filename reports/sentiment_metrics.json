@@ -1,0 +1,97 @@
+{
+  "baseline": {
+    "negative": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1142.0
+    },
+    "neutral": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 570.0
+    },
+    "positive": {
+      "precision": 0.748752568241855,
+      "recall": 1.0,
+      "f1-score": 0.856327626720376,
+      "support": 5102.0
+    },
+    "accuracy": 0.748752568241855,
+    "macro avg": {
+      "precision": 0.24958418941395166,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.28544254224012533,
+      "support": 6814.0
+    },
+    "weighted avg": {
+      "precision": 0.5606304084487738,
+      "recall": 0.748752568241855,
+      "f1-score": 0.641177509763334,
+      "support": 6814.0
+    }
+  },
+  "logistic_regression": {
+    "negative": {
+      "precision": 0.653250773993808,
+      "recall": 0.7390542907180385,
+      "f1-score": 0.6935086277732129,
+      "support": 1142.0
+    },
+    "neutral": {
+      "precision": 0.27487562189054726,
+      "recall": 0.387719298245614,
+      "f1-score": 0.32168850072780203,
+      "support": 570.0
+    },
+    "positive": {
+      "precision": 0.9491309877066554,
+      "recall": 0.8776950215601724,
+      "f1-score": 0.9120162932790224,
+      "support": 5102.0
+    },
+    "accuracy": 0.8134722629879659,
+    "macro avg": {
+      "precision": 0.6257524611970036,
+      "recall": 0.6681562035079417,
+      "f1-score": 0.6424044739266791,
+      "support": 6814.0
+    },
+    "weighted avg": {
+      "precision": 0.8431402682210003,
+      "recall": 0.8134722629879659,
+      "f1-score": 0.826013564226802,
+      "support": 6814.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      844,
+      199,
+      99
+    ],
+    [
+      208,
+      221,
+      141
+    ],
+    [
+      240,
+      384,
+      4478
+    ]
+  ],
+  "class_order": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "train_seconds": 1.161817958112806,
+  "vocabulary_size": 50000,
+  "iterations": [
+    27
+  ],
+  "convergence_warnings": [],
+  "test_prediction_passes": 1
+}
